@@ -1,8 +1,5 @@
 # Hi there, I'm Adoumadji Benoudjita Alex! 👋
 
-![Banner Image](your_banner_image_url_here)
-
-## About Me 🚀
 Software Engineer | Cloud & DevOps Enthusiast
 
 I am a Software Engineer with a solid foundation in Computer Science and an MSc in IoT & Intelligent Systems. My core focus is on building robust, data-driven applications, with a specialized interest in how these systems integrate with the edge and the cloud.  I love tackling complex problems, learning new skills, and collaborating with diverse teams to create innovative solutions.
